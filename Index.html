@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Water Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{
+  --primary:#00b4d8;
+  --dark:#03045e;
+  --bg:#0b132b;
+  --card:#1c2541;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:#fff}
+
+/* Navbar */
+nav{display:flex;justify-content:space-between;align-items:center;padding:15px 40px;background:rgba(0,0,0,0.4);backdrop-filter:blur(10px);position:sticky;top:0;z-index:1000}
+nav h2{color:var(--primary)}
+nav a{color:#fff;margin-left:20px;text-decoration:none;font-weight:500}
+nav a:hover{color:var(--primary)}
+
+/* Hero */
+.hero{height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(135deg,#00b4d8,#03045e)}
+.hero h1{font-size:3rem}
+.hero p{margin:15px 0;font-size:1.1rem}
+.btn{background:#fff;color:#000;padding:10px 25px;border-radius:30px;text-decoration:none;font-weight:600;transition:0.3s}
+.btn:hover{transform:scale(1.05)}
+
+section{padding:70px 20px}
+.container{max-width:1100px;margin:auto}
+.card{background:var(--card);padding:25px;border-radius:15px;margin-bottom:20px;box-shadow:0 10px 30px rgba(0,0,0,0.3);transition:0.4s}
+.card:hover{transform:translateY(-5px)}
+h2{color:var(--primary);margin-bottom:15px}
+
+/* Grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.box{background:#243b55;padding:20px;border-radius:12px;text-align:center}
+.box i{font-size:30px;color:var(--primary);margin-bottom:10px}
+
+/* Diagram */
+.diagram img{width:100%;border-radius:12px;margin-top:15px}
+
+/* Team */
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.member{background:#243b55;padding:20px;border-radius:12px;text-align:center}
+
+footer{text-align:center;padding:20px;background:#000;margin-top:40px}
+</style>
+</head>
+<body>
+
+<nav>
+<h2>💧 WaterTech</h2>
+<div>
+<a href="#about">About</a>
+<a href="#solutions">Solutions</a>
+<a href="#impact">Impact</a>
+<a href="#team">Team</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>Smart Water Management</h1>
+<p>Building a sustainable future with intelligent water solutions</p>
+<a href="#about" class="btn">Get Started</a>
+</div>
+
+<section id="about">
+<div class="container">
+<div class="card">
+<h2>About the Project</h2>
+<p>Water is one of the most critical resources for life, yet it is under severe stress globally. According to global studies, freshwater availability is decreasing due to overuse, pollution, and climate change. Smart water management focuses on optimizing water usage through efficient systems and innovative technologies.</p>
+<p>This project explores sustainable practices such as conservation, recycling, and smart monitoring systems. It highlights how integrating traditional methods with modern innovations can help tackle water scarcity effectively.</p>
+<p>With increasing urbanization and industrial growth, the demand for water continues to rise. Therefore, adopting smart water solutions is essential to ensure long-term sustainability and environmental balance.</p>
+</div>
+</div>
+</section>
+
+<section id="story">
+<div class="container">
+<div class="card">
+<h2>Problem → Solution → Impact</h2>
+
+<h3>🚨 Problem</h3>
+<p>Rapid urbanization, groundwater depletion, leakage in pipelines, and inefficient irrigation practices are causing severe water scarcity. Many regions face seasonal shortages and declining water quality.</p>
+
+<h3>💡 Solution</h3>
+<div class="grid">
+<div class="box"><i class="fas fa-search"></i><p><strong>Leak Detection:</strong> Smart sensors identify and reduce water loss.</p></div>
+<div class="box"><i class="fas fa-cloud-rain"></i><p><strong>Rainwater Harvesting:</strong> Captures rain for reuse.</p></div>
+<div class="box"><i class="fas fa-recycle"></i><p><strong>Recycling:</strong> Greywater reused for non-drinking purposes.</p></div>
+<div class="box"><i class="fas fa-microchip"></i><p><strong>IoT Systems:</strong> Monitor and optimize water usage.</p></div>
+</div>
+
+<h3>🌍 Impact</h3>
+<p>These solutions lead to reduced water wastage, improved availability, and long-term sustainability. Communities benefit from reliable water supply, agriculture becomes more efficient, and environmental balance is maintained.</p>
+
+</div>
+</div>
+</section>
+
+<section id="solutions">
+<div class="container">
+<div class="card">
+<h2>Smart Solutions</h2>
+<p>Modern water management involves the use of advanced technologies and sustainable practices to reduce wastage and improve efficiency. Some key solutions include:</p>
+<div class="grid">
+<div class="box"><i class="fas fa-cloud-rain"></i><p><strong>Rainwater Harvesting:</strong> Collecting and storing rainwater for future use, reducing dependency on groundwater.</p></div>
+<div class="box"><i class="fas fa-recycle"></i><p><strong>Greywater Recycling:</strong> Reusing water from sinks and showers for irrigation and cleaning purposes.</p></div>
+<div class="box"><i class="fas fa-leaf"></i><p><strong>Smart Irrigation:</strong> Using sensors and automation to provide water only when required.</p></div>
+<div class="box"><i class="fas fa-microchip"></i><p><strong>IoT Monitoring:</strong> Real-time tracking of water usage and leak detection using smart devices.</p></div>
+</div>
+<p style="margin-top:15px">These solutions help in conserving water, improving efficiency, and ensuring sustainable usage across different sectors.</p>
+<div class="diagram">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Rainwater_harvesting_system.png">
+</div>
+</div>
+</div>
+</section>
+
+<section id="impact">
+<div class="container">
+<div class="card">
+<h2>Impact & Learning</h2>
+<p>Effective water management has a significant impact on society, the environment, and economic development. It helps in reducing water scarcity, improving agricultural productivity, and supporting sustainable urban development.</p>
+<div class="grid">
+<div class="box"><i class="fas fa-globe"></i><p><strong>Sustainability:</strong> Ensures long-term availability of water resources.</p></div>
+<div class="box"><i class="fas fa-users"></i><p><strong>Community Role:</strong> Encourages responsible usage and awareness.</p></div>
+<div class="box"><i class="fas fa-chart-line"></i><p><strong>Efficiency:</strong> Optimizes water usage in industries and homes.</p></div>
+<div class="box"><i class="fas fa-lightbulb"></i><p><strong>Innovation:</strong> Promotes smart technologies for better management.</p></div>
+</div>
+<p style="margin-top:15px">Through this project, we learned the importance of combining awareness with technology to address real-world environmental challenges.</p>
+</div>
+</div>
+</section>
+
+<section id="team">
+<div class="container">
+<div class="card">
+<h2>Our Team</h2>
+<div class="team">
+<div class="member"><h4>Syed Nihaal</h4><p>NB25AER112</p></div>
+<div class="member"><h4>Syed Rehan Pasha</h4><p>NB25AER113</p></div>
+<div class="member"><h4>Santhosh A S</h4><p>NB25AER092</p></div>
+<div class="member"><h4>Supreeth S</h4><p>NB25AER110</p></div>
+<div class="member"><h4>Yanish M B</h4><p>NB25AER127</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="stats">
+<div class="container">
+<div class="card">
+<h2>Our Impact in Numbers</h2>
+<div class="grid">
+  <div class="box"><i class="fas fa-tint"></i><h3 class="counter" data-target="1000000">0</h3><p>Liters Saved</p></div>
+  <div class="box"><i class="fas fa-home"></i><h3 class="counter" data-target="500">0</h3><p>Homes Impacted</p></div>
+  <div class="box"><i class="fas fa-leaf"></i><h3 class="counter" data-target="300">0</h3><p>Farms Optimized</p></div>
+  <div class="box"><i class="fas fa-tools"></i><h3 class="counter" data-target="200">0</h3><p>Leaks Prevented</p></div>
+</div>
+<p style="margin-top:15px">These indicative figures show the potential impact of adopting smart water management practices at scale.</p>
+</div>
+</div>
+</section>
+
+<section id="why-it-matters">
+<div class="container">
+<div class="card">
+<h2>Why This Project Matters</h2>
+<p>Water scarcity is not a distant problem—it is already affecting cities, villages, agriculture, and industries across the world. Without immediate action, future generations may face severe shortages of clean and safe water.</p>
+
+<div class="grid">
+<div class="box"><i class="fas fa-exclamation-triangle"></i><p><strong>Rising Crisis:</strong> Increasing demand and climate change are reducing water availability.</p></div>
+<div class="box"><i class="fas fa-seedling"></i><p><strong>Food Security:</strong> Agriculture depends heavily on efficient water usage.</p></div>
+<div class="box"><i class="fas fa-city"></i><p><strong>Urban Growth:</strong> Cities need smart systems to manage limited resources.</p></div>
+<div class="box"><i class="fas fa-globe"></i><p><strong>Sustainability:</strong> Conservation ensures resources for future generations.</p></div>
+</div>
+
+<p style="margin-top:15px">This project highlights practical solutions that can be implemented at individual, community, and industrial levels. By combining awareness with technology, we can move towards a future where water is managed efficiently and sustainably.</p>
+
+<p><strong>In simple terms:</strong> If we manage water smartly today, we secure life tomorrow.</p>
+
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2025 WaterTech Project | NMIT Bengaluru</p>
+</footer>
+
+<script>
+// Animated Counters
+const counters = document.querySelectorAll('.counter');
+const runCounters = () => {
+  counters.forEach(counter => {
+    const target = +counter.getAttribute('data-target');
+    const speed = 200;
+    const update = () => {
+      const count = +counter.innerText;
+      const inc = Math.ceil(target / speed);
+      if (count < target) {
+        counter.innerText = count + inc;
+        requestAnimationFrame(update);
+      } else {
+        counter.innerText = target.toLocaleString();
+      }
+    };
+    update();
+  });
+};
+
+// Trigger on view
+let started = false;
+window.addEventListener('scroll', () => {
+  const section = document.getElementById('stats');
+  if (!section || started) return;
+  const top = section.getBoundingClientRect().top;
+  if (top < window.innerHeight - 100) {
+    started = true;
+    runCounters();
+  }
+});
+</script>
+</body>
+</html>
